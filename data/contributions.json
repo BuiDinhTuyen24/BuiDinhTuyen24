@@ -1,13 +1,13 @@
 {
   "username": "BuiDinhTuyen24",
-  "generated_at": "2026-12-10T23:01:20Z",
+  "generated_at": "2026-12-11T23:41:42Z",
   "range": {
     "start": "2025-12-07",
-    "end": "2026-12-10"
+    "end": "2026-12-11"
   },
-  "total_contributions": 230,
-  "active_days": 30,
-  "avg_per_active_day": 7.7,
+  "total_contributions": 227,
+  "active_days": 29,
+  "avg_per_active_day": 7.8,
   "current_streak": {
     "length": 0,
     "start": null,
@@ -49,7 +49,7 @@
     },
     {
       "month": "2026-06",
-      "total": 27
+      "total": 24
     },
     {
       "month": "2026-07",
@@ -819,7 +819,7 @@
     },
     {
       "date": "2026-06-10",
-      "count": 3
+      "count": 0
     },
     {
       "date": "2026-06-11",
@@ -1551,6 +1551,10 @@
     },
     {
       "date": "2026-12-10",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
       "count": 0
     }
   ]
